@@ -1,2 +1,2 @@
 # SSA-Energy-Access-SQL-Analysis
-SQL-based exploratory analysis of electricity access, rural-urban disparities, and clean cooking progress across 49 African countries using World Bank data (2000–2024).
+This project analyses electricity and clean cooking access across 49 African countries using World Bank data from 2000 to 2024. Using MySQL, it examines historical access trends, rural-urban disparities, population-weighted access rates, and estimated populations without access. The analysis finds that improvements in access percentages have not necessarily translated into reductions in the absolute number of people lacking modern energy services, highlighting the importance of accounting for population growth in energy access planning.
