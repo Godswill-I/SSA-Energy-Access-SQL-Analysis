@@ -133,6 +133,7 @@ SSA-Energy-Access-SQL-Analysis/
 │   └── README.md
 └── results/
     └── key_findings.md
+    └── SSA_Energy_Access_Report.pdf
 ```
 
 ## Sources and attribution
