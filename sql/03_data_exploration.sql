@@ -1582,3 +1582,18 @@ ORDER BY access_2024 ASC;
 
 
 
+CREATE TABLE population (
+    country_code CHAR(3) NOT NULL,
+    year YEAR NOT NULL,
+    population_total BIGINT NOT NULL,
+    rural_population BIGINT NOT NULL,
+
+    PRIMARY KEY (country_code, year),
+
+    FOREIGN KEY (country_code)
+        REFERENCES countries(country_code),
+
+    CHECK (population_total > 0),
+    CHECK (rural_population >= 0),
+    CHECK (rural_population <= population_total)
+);
